@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Upload Photo</title>
+</head>
+
+<body>
+
+    <h1>Upload Photo</h1>
+
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+
+        <label>Select a photo:</label>
+
+        <input type="file" name="photo">
+
+        <br><br>
+
+           <button type="submit">Upload</button>
+
+    </form>
+
+    <br>
+
+    <a href="/login">
+        <button>Back to Dashboard</button>
+    </a>
+
+</body>
+</html>

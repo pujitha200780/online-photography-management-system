@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photography Studio | Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #f7f4ef, #e9eef7);
+            color: #17213a;
+        }
+
+        /* Navbar */
+        .navbar {
+            height: 80px;
+            background: linear-gradient(90deg, #11152d, #24204a);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+        }
+
+        .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #d39a68;
+        }
+
+        .home {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 55px 20px 35px;
+        }
+
+        .header h1 {
+            font-size: 46px;
+            margin-bottom: 15px;
+        }
+
+        .header h1 span {
+            color: #a66543;
+        }
+
+        .line {
+            width: 85px;
+            height: 4px;
+            background: #a66543;
+            margin: 0 auto 25px;
+            border-radius: 10px;
+        }
+
+        .header p {
+            max-width: 750px;
+            margin: auto;
+            color: #687187;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        /* Management */
+        .management {
+            max-width: 1200px;
+            margin: 20px auto 70px;
+            padding: 0 25px;
+        }
+
+        .management h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            padding: 40px 25px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #70788a;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #25265f;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #a66543;
+        }
+
+        /* Services */
+        .services {
+            background: linear-gradient(135deg, #11152d, #24204a);
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            color: white;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .service-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .service {
+            background: #25265f;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        footer {
+            background: #0d1025;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 800px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .header h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            📷 <span>Photography</span> Studio
+        </div>
+
+        <a href="/" class="home">Home</a>
+
+    </nav>
+
+
+    <!-- Header -->
+    <section class="header">
+
+        <h1>
+            Photography <span>Dashboard</span>
+        </h1>
+
+        <div class="line"></div>
+
+        <p>
+            Welcome to your Photography Studio dashboard.
+            Manage your photos, upload new memories and
+            explore your beautiful albums.
+        </p>
+
+    </section>
+
+
+    <!-- Studio Management -->
+    <section class="management">
+
+        <h2>Studio Management</h2>
+
+        <div class="cards">
+
+            <!-- Manage -->
+            <div class="card">
+
+                <div class="icon">🖼️</div>
+
+                <h3>Manage Photos</h3>
+
+                <p>
+                    View and manage all your uploaded
+                    photographs in one place.
+                </p>
+
+                <a href="/manage" class="btn">
+                    Manage Photos
+                </a>
+
+            </div>
+
+
+            <!-- Upload -->
+            <div class="card">
+
+                <div class="icon">📤</div>
+
+                <h3>Upload Photos</h3>
+
+                <p>
+                    Add new photographs to your
+                    studio collection quickly and easily.
+                </p>
+
+                <a href="/upload" class="btn">
+                    Upload Photos
+                </a>
+
+            </div>
+
+
+            <!-- Albums -->
+            <div class="card">
+
+                <div class="icon">✨</div>
+
+                <h3>Photo Albums</h3>
+
+                <p>
+                    Explore your beautiful collection
+                    of captured moments.
+                </p>
+
+                <a href="/albums" class="btn">
+                    View Albums
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services -->
+    <section class="services">
+
+        <h2>Our Photography Services</h2>
+
+        <div class="service-list">
+
+            <div class="service">📷 Portrait Photography</div>
+
+            <div class="service">💍 Wedding Photography</div>
+
+            <div class="service">🎉 Event Photography</div>
+
+            <div class="service">👶 Baby Photography</div>
+
+            <div class="service">🌄 Outdoor Photography</div>
+
+            <div class="service">🎥 Photo & Video Shoots</div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        © 2026 Photography Studio | Capturing Memories Forever 📷
+    </footer>
+
+</body>
+</html>

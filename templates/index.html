@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Photography Studio | Home</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f7f4ef, #e9eef7);
+            color: #17213a;
+        }
+
+        /* Navigation */
+        .navbar {
+            height: 80px;
+            background: linear-gradient(90deg, #11152d, #24204a);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .logo span {
+            color: #d39a68;
+        }
+
+        .home-link {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        /* Main */
+        .hero {
+            min-height: calc(100vh - 80px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .content {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        .camera-icon {
+            font-size: 55px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 18px;
+            color: #151a30;
+        }
+
+        h1 span {
+            color: #a66543;
+        }
+
+        .underline {
+            width: 90px;
+            height: 4px;
+            background: #a66543;
+            margin: 0 auto 25px;
+            border-radius: 10px;
+        }
+
+        .welcome {
+            font-size: 19px;
+            line-height: 1.7;
+            color: #626b7f;
+            margin-bottom: 45px;
+        }
+
+        /* Services */
+        .services-title {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 25px;
+            color: #151a30;
+        }
+
+        .services {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .service {
+            background: white;
+            padding: 18px 28px;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+            min-width: 200px;
+            transition: 0.3s;
+        }
+
+        .service:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+        }
+
+        /* Button */
+        .dashboard-btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 14px 32px;
+            background: #25265f;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .dashboard-btn:hover {
+            background: #a66543;
+            transform: translateY(-3px);
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 45px;
+            padding: 20px;
+            background: #11152d;
+            color: white;
+            text-align: center;
+        }
+
+        /* Mobile */
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 0 5%;
+            }
+
+            .logo {
+                font-size: 21px;
+            }
+
+            h1 {
+                font-size: 34px;
+            }
+
+            .welcome {
+                font-size: 16px;
+            }
+
+            .services-title {
+                font-size: 27px;
+            }
+
+            .service {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            📷 <span>Photography</span> Studio
+        </div>
+
+        <a href="/dashboard" class="home-link">Dashboard</a>
+    </nav>
+
+
+    <!-- Main Content -->
+    <section class="hero">
+
+        <div class="content">
+
+            <div class="camera-icon">📸</div>
+
+            <h1>
+                Welcome to <span>Photography Studio</span>
+            </h1>
+
+            <div class="underline"></div>
+
+            <p class="welcome">
+                Capture beautiful moments, preserve precious memories,
+                and manage your photographs with ease.
+            </p>
+
+
+            <!-- Services -->
+            <h2 class="services-title">
+                Our Services
+            </h2>
+
+            <div class="services">
+
+                <div class="service">
+                    📷 Portrait Photography
+                </div>
+
+                <div class="service">
+                    💍 Wedding Photography
+                </div>
+
+                <div class="service">
+                    🎉 Event Photography
+                </div>
+
+                <div class="service">
+                    👶 Baby Photography
+                </div>
+
+                <div class="service">
+                    🌄 Outdoor Photography
+                </div>
+
+                <div class="service">
+                    🎥 Photo & Video Shoots
+                </div>
+
+            </div>
+
+
+            <a href="/dashboard" class="dashboard-btn">
+                Explore Photography Studio →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        © 2026 Photography Studio | Capturing Memories Forever 📷
+    </footer>
+
+</body>
+</html>
